@@ -20,3 +20,8 @@ Netflix Movies and TV Shows dataset from Kaggle.
 
 ## Tools
 Python, Pandas, NumPy, Matplotlib, Seaborn
+
+## How to run
+1. Clone the repository
+2. Install the libraries: `pip install pandas numpy matplotlib seaborn`
+3. Open `Netflix_EDA.ipynb` in Jupyter Notebook and run all cells
